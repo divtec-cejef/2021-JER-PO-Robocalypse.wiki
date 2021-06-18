@@ -28,7 +28,7 @@ Le joueur sur la Wii Board sera devant l'écran. Il devra esquiver les attaques 
 ### Boss
 Le boss aura plusieurs type d'attaque afin de varier le gameplay. Il possèdera un bouclier que seul un type d'arme pourra traverser.
 ### Joueur Hololens 1
-Le joueur équipé de l'Hololens 1 sera devant une table vide, grâce au casque de réalité augmentée, il verra des boosts et des armes qu'il pourra sélectionner afin d'aider son coéquipier dans le jeu.
+Le joueur équipé de l'Hololens 1 sera devant une table vide, grâce au casque de réalité augmentée, il verra des boosts et des armes qu'il pourra sélectionner afin de changer les boosts et les armes de son coéquipier dans le jeu.
 ### Score
 Le score du duo s'incrémentera à chaque fois qu'il touche le boss, attention au bouclier de ce dernier. Le score se décrémentera à chaque fois que le personnage à l'écran se fait toucher par le boss.
 ## Fonctionnement du jeu
