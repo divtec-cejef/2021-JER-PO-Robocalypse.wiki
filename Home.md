@@ -2,7 +2,8 @@
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/plans%20de%20travail/titre.png)
 ## Table des matières
 * [Introduction](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Home/_edit#introduction)
-* [Présentation du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Home/_edit#pr%C3%A9sentation-de-jeu)
+* [Présentation du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Home/_edit#pr%C3%A9sentation-du-jeu)
+* [Déroulement du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Home/_edit#d%C3%A9roulement-du-jeu)
 ## Introduction
 Notre projet portes ouvertes s'appelle Robocalypse, c'est un combat de boss en 3D aux graphisme cartoonesques. Le jeu se jouera à deux joueurs; un aura une Wii Board et l'autre un Hololens 1.
 
@@ -13,6 +14,12 @@ Le joueur doté de l'Hololens 1 devra chercher des bonus, que seul lui verra, po
 Nous avons pour but de créer un jeu de coopération. Les deux joueurs devront s’unir afin de terrasser Mr. Freeze.
 
 Notre jeu se déroule après que l'intelligence artificielle ait pris le contrôle de la terre. Notre personnage essaye de fuir la terre à bord de sa fusée, mais il se fait vite rattraper par le vil Mr. Freeze.
-
-
-
+## Déroulement du jeu
+### Joueur Wii Board
+Le joueur sur la Wii Board sera devant l'écran. Il devra esquiver les attaques du boss à l'aide de la Wii Board. Le personnage, que le joueur contrôlera sur l'écran, sera en face du boss et il tirera sur le boss automatiquement.
+### Boss
+Le boss aura plusieurs type d'attaque afin de varier le gameplay. Il possèdera un bouclier que seul un type d'arme pourra traverser.
+### Joueur Hololens 1
+Le joueur équipé de l'Hololens 1 sera devant une table vide, grâce au casque de réalité augmentée, il verra des boosts et des armes qu'il pourra sélectionner afin d'aider son coéquipier dans le jeu.
+### Score
+Le score du duo s'incrémentera à chaque fois qu'il touche le boss, attention au bouclier de ce dernier. Le score se décrémentera à chaque fois que le personnage à l'écran se fait toucher par le boss.
