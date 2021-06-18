@@ -34,6 +34,8 @@ Le score du duo s'incrémentera à chaque fois qu'il touche le boss, attention a
 ## Fonctionnement du jeu
 ### Environnement de travail
 Pour réaliser ce projet, nous avons choisi de créer notre jeu dans Unity, nous créons nos scripts dans Rider ou Visual Studio Code 2019.
+
+Les dessins ont été réalisés sur Adobe Illustrator
 ### Wii Board
 La Wii Board servira à un joueur de se déplacer dans le jeu. La Wii Board nous offre quatre directions:
 * En mettant du poids sur la gauche de la Wii Board, le personnage dans le jeu de déplacera sur la gauche.
