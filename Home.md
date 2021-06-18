@@ -22,6 +22,22 @@ Le joueur doté de l'Hololens 1 devra chercher des bonus, que seul lui verra, po
 Nous avons pour but de créer un jeu de coopération. Les deux joueurs devront s’unir afin de terrasser Mr. Freeze.
 
 Notre jeu se déroule après que l'intelligence artificielle ait pris le contrôle de la terre. Notre personnage essaye de fuir la terre à bord de sa fusée, mais il se fait vite rattraper par le vil Mr. Freeze.
+
+### Mr. Freeze
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/boss/mr.freeze/mr.freeze.png" height="300">
+
+***
+
+### Joueur 1
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/joueur/astronaute/astronaute.png" height="300">
+
+***
+
+### Décor
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/plans%20de%20travail/fond.png" height="300">
+
+***
+
 ## Déroulement du jeu
 ### Joueur Wii Board
 Le joueur sur la Wii Board sera devant l'écran. Il devra esquiver les attaques du boss à l'aide de la Wii Board. Le personnage, que le joueur contrôlera sur l'écran, sera en face du boss et il tirera sur le boss automatiquement.
