@@ -4,6 +4,10 @@
 * [Introduction](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#introduction)
 * [Présentation du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#pr%C3%A9sentation-du-jeu)
 * [Déroulement du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#d%C3%A9roulement-du-jeu)
+> * [Joueur Wii Board](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#joueur-wii-board)
+> * [Boss](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#boss)
+> * [Joueur HoloLens 1](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#joueur-hololens-1)
+> * [Score](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#score)
 ## Introduction
 Notre projet portes ouvertes s'appelle Robocalypse, c'est un combat de boss en 3D aux graphisme cartoonesques. Le jeu se jouera à deux joueurs; un aura une Wii Board et l'autre un Hololens 1.
 
