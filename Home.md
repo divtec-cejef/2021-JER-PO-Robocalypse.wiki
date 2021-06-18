@@ -3,9 +3,6 @@
 ## Table des matières
 * [Introduction](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#introduction)
 * [Présentation du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#pr%C3%A9sentation-du-jeu)
-> * [Mr. Freeze](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#mr-freeze)
-> * [Joueur 1](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#joueur-1)
-> * [Décor](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#Décor)
 * [Déroulement du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#d%C3%A9roulement-du-jeu)
 > * [Joueur Wii Board](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#joueur-wii-board)
 > * [Boss](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#boss)
@@ -26,20 +23,11 @@ Nous avons pour but de créer un jeu de coopération. Les deux joueurs devront s
 
 Notre jeu se déroule après que l'intelligence artificielle ait pris le contrôle de la terre. Notre personnage essaye de fuir la terre à bord de sa fusée, mais il se fait vite rattraper par le vil Mr. Freeze.
 
-### Mr. Freeze
-<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/boss/mr.freeze/mr.freeze.png" height="300">
+Voici quelques éléments du jeu; Mr. Freeze, le joueur et le décor
 
-***
-
-### Joueur 1
-<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/joueur/astronaute/astronaute.png" height="300">
-
-***
-
-### Décor
-<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/plans%20de%20travail/fond.png" height="300">
-
-***
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/boss/mr.freeze/mr.freeze.png" height="250">
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/joueur/astronaute/astronaute.png" height="250">
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/plans%20de%20travail/fond.png" height="250">
 
 ## Déroulement du jeu
 ### Joueur Wii Board
