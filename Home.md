@@ -25,9 +25,9 @@ Notre jeu se déroule après que l'intelligence artificielle ait pris le contrô
 
 Voici quelques éléments du jeu; Mr. Freeze, le joueur et le décor
 
-<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/boss/mr.freeze/mr.freeze.png" height="250">
-<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/joueur/astronaute/astronaute.png" height="250">
-<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/plans%20de%20travail/fond.png" height="250">
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/boss/mr.freeze/mr.freeze.png" height="225">
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/joueur/astronaute/astronaute.png" height="225">
+<img src="https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/c90bf36b63b189d3531c435549c7c2dee971c726/graphique/exportation%20ai/plans%20de%20travail/fond.png" height="225">
 
 ## Déroulement du jeu
 ### Joueur Wii Board
