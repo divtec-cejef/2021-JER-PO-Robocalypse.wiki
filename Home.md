@@ -27,3 +27,14 @@ Le boss aura plusieurs type d'attaque afin de varier le gameplay. Il possèdera 
 Le joueur équipé de l'Hololens 1 sera devant une table vide, grâce au casque de réalité augmentée, il verra des boosts et des armes qu'il pourra sélectionner afin d'aider son coéquipier dans le jeu.
 ### Score
 Le score du duo s'incrémentera à chaque fois qu'il touche le boss, attention au bouclier de ce dernier. Le score se décrémentera à chaque fois que le personnage à l'écran se fait toucher par le boss.
+## Fonctionnement du jeu
+### Environnement de travail
+Pour réaliser ce projet, nous avons choisi de créer notre jeu dans Unity, nous créons nos scripts dans Rider ou Visual Studio Code 2019.
+### Wii Board
+La Wii Board servira à un joueur de se déplacer dans le jeu. La Wii Board nous offre quatre directions:
+* En mettant du poids sur la gauche de la Wii Board, le personnage dans le jeu de déplacera sur la gauche.
+* En mettant du poids sur la droite de la Wii Board, le personnage dans le jeu de déplacera sur la droite.
+* En mettant du poids sur l'avant de la Wii Board, le personnage dans le jeu sautera.
+* En mettant du poids sur l'arrière de la Wii Board, le personnage dans le jeu s'accroupira.
+### Hololens 1
+L'Hololens 1 servira à un joueur de voir et de sélectionner des boosts et des armes en réalité augmentée. La communication entre le jeu et l'Hololens 1 se fera via un serveur Web.
