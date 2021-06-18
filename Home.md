@@ -3,6 +3,9 @@
 ## Table des matières
 * [Introduction](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#introduction)
 * [Présentation du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#pr%C3%A9sentation-du-jeu)
+> * [Mr. Freeze](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#mr-freeze)
+> * [Joueur 1](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#joueur-1)
+> * [Décor](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#Décor)
 * [Déroulement du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#d%C3%A9roulement-du-jeu)
 > * [Joueur Wii Board](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#joueur-wii-board)
 > * [Boss](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#boss)
