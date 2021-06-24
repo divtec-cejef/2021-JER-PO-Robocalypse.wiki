@@ -61,4 +61,6 @@ L'Hololens 1 servira à un joueur de voir et de sélectionner des boosts et des 
 ## Serveur Web
 pour le serveur Web, on a utilisé une infrastructure Web minimaliste nommée : Express. On a aussi utilisé Visual Studio Code pour la partie codage du serveur.
 ### Mis en place
-Express utilise Node.js donc il faut l'installer. Voici le lien vers l'installeur : https://nodejs.org/en/
+Express utilise Node.js donc il faut l'installer. Voici le lien vers l'installeur de node.js : https://nodejs.org/en/
+
+test
