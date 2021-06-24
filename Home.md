@@ -58,3 +58,7 @@ L'Hololens 1 servira à un joueur de voir et de sélectionner des boosts et des 
 * Wii Board, elle sert comme contrôleur pour le joueur (la partie PC du jeu)
 * Passerelle, elle nous permet de créer notre réseau et de permettre aux deux jeux (jeu Hololens et jeu PC) de communiquer entre eux. La passerelle redirige vers le réseau de l'école
 * Access Point, il permet d'avoir une connexion sans fil à notre réseau. Utile pour l'Hololens parce qu'il peut se connecter uniquement au réseau sans fil.
+## Serveur Web
+pour le serveur Web, on a utilisé une infrastructure Web minimaliste nommée : Express. On a aussi utilisé Visual Studio Code pour la partie codage du serveur.
+### Mis en place
+Express utilise Node.js donc il faut l'installer. Voici le lien vers l'installeur : https://nodejs.org/en/
