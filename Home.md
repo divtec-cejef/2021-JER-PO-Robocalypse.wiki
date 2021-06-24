@@ -68,3 +68,21 @@ Dans Visual Studio Code :
 1. Aller dans file -> Open Folder et choisissez un dossier vide qui servira à accueillir le serveur Web
 2. Ensuite allez dans Terminal -> New Terminal
 3. Dans le Terminal, écrivez `npm install express`. Une installation se lance.
+4. Une fois l'installation finie, un fichier package-lock.json a été crée.
+5. Mettez votre curseur dessous et faite clic droit -> New File. Nommez-le index.js
+6. C'est dans index.js qu'on va mettre le code pour le serveur.
+7. Mettez se code dans index.js 
+`
+const express = require('express')
+const app = express()
+const port = 3000
+
+app.get('/', (req, res) => {
+  res.send('Hello World!')
+})
+
+app.listen(port, () => {
+  console.log(`Example app listening at http://localhost:${port}`)
+})
+
+`
