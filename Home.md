@@ -51,3 +51,8 @@ La Wii Board servira à un joueur de se déplacer dans le jeu. La Wii Board nous
 * En mettant du poids sur l'arrière de la Wii Board, le personnage dans le jeu s'accroupira.
 ### Hololens 1
 L'Hololens 1 servira à un joueur de voir et de sélectionner des boosts et des armes en réalité augmentée. La communication entre le jeu et l'Hololens 1 se fera via un serveur Web.
+# Matériel et infrastructure
+## Liste du matériel
+* Intel Nuc, il sert comme support pour lancer le jeu Robocalypse (la partie PC du jeu) et aussi il héberge le serveur Web
+* Hololens, il sert comme support pour lancer le jeu Robocalypse (la partie Hololens du jeu)
+* 
