@@ -90,3 +90,8 @@ console.log(`Example app listening at http://localhost:${port}`)
 8. Ensuite, retournez dans le terminal et ecrivez `node index.js`
 9. Normalement votre serveur c'est lancé et vous pouvez aller dans le navigateur et mettre l'URL (http://localhost:3000)
 10. Le serveur affichera un Hello World ce qui signifie qu'il marche
+
+## Réseau
+Pour pouvoir établir la connexion du jeu entre la partie PC et Hololens, il nous fallait notre propre réseau.
+### Passerelle
+On a utilisé et configuré une passerelle pour créer notre propre petit réseau
