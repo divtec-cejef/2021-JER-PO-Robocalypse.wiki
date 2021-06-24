@@ -55,4 +55,6 @@ L'Hololens 1 servira à un joueur de voir et de sélectionner des boosts et des 
 ## Liste du matériel
 * Intel Nuc, il sert comme support pour lancer le jeu Robocalypse (la partie PC du jeu) et aussi il héberge le serveur Web
 * Hololens, il sert comme support pour lancer le jeu Robocalypse (la partie Hololens du jeu)
-* 
+* Wii Board, elle sert comme contrôleur pour le joueur (la partie PC du jeu)
+* Passerelle, elle nous permet de créer notre réseau et de permettre au jeu de communiquer entre eux. La passerelle redirige vers le réseau de l'école
+* Access Point, il permet d'avoir une connexion sans fil à notre réseau. Utile pour l'Hololens parce qu'il peut se connecter uniquement au réseau sans fil
