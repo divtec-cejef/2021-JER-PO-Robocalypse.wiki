@@ -73,7 +73,7 @@ Dans Visual Studio Code :
 6. C'est dans index.js qu'on va mettre le code pour le serveur.
 7. Mettez se code dans index.js 
 
-
+```
 const express = require('express')
 const app = express()
 const port = 3000
@@ -83,5 +83,10 @@ app.get('/', (req, res) => {
 })
 
 app.listen(port, () => {
-  console.log(`Example app listening at http://localhost:${port}`)
+console.log(`Example app listening at http://localhost:${port}`)
 })
+```
+
+8. Ensuite, retournez dans le terminal et ecrivez `node index.js`
+9. Normalement votre serveur c'est lancé et vous pouvez aller dans le navigateur et mettre l'URL (http://localhost:3000)
+10. Le serveur affichera un Hello World ce qui signifie qu'il marche
