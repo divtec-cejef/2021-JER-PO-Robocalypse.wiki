@@ -62,5 +62,9 @@ L'Hololens 1 servira à un joueur de voir et de sélectionner des boosts et des 
 pour le serveur Web, on a utilisé une infrastructure Web minimaliste nommée : Express. On a aussi utilisé Visual Studio Code pour la partie codage du serveur.
 ### Mis en place
 Express utilise Node.js donc il faut l'installer. Voici le lien vers l'installeur de node.js : https://nodejs.org/en/
-
-test
+On a aussi utilisé Visual Studio Code. Voici un autre lien pour l'installeur de Visual Studio Code : https://code.visualstudio.com/download
+Une fois installé, vous pouvez lancer Visual Studio Code.
+Dans Visual Studio Code : 
+1. Aller dans file -> Open Folder et choisissez un dossier vide qui servira à accueillir le serveur Web
+2. Ensuite allez dans Terminal -> New Terminal
+3. Dans le Terminal, écrivez `npm install express`. Une installation se lance.
