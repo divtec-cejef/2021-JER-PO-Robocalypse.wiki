@@ -102,3 +102,9 @@ console.log(`Example app listening at http://localhost:${port}`)
 Pour pouvoir établir la connexion du jeu entre la partie PC et Hololens, il nous fallait notre propre réseau.
 ### Passerelle
 On a utilisé et configuré une passerelle pour créer notre propre petit réseau
+# Problème rencontré
+## Hololens
+On a eu pas mal de problème et beaucoup de temps perdu. Le problème majeur était la communication entre le jeu qui se joue sur l'Hololens et le jeu qui se joue sur le PC. On a essayé plusieurs manière. Mais la manière qui a fonctionné est le serveur Web. Même si cet façon marche, il nous a fallu faire quelque modification dans les options du projet.
+
+Voici les modifications à faire : 
+1. Edit -> Project Settings -> Player -> Publishing Settings
