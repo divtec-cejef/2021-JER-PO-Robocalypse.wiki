@@ -104,10 +104,13 @@ Pour pouvoir établir la connexion du jeu entre la partie PC et Hololens, il nou
 On a utilisé et configuré une passerelle pour créer notre propre petit réseau
 # Problème rencontré
 ## Hololens
-On a eu pas mal de problème et beaucoup de temps perdu. L'un des problème était d'apprendre à coder pour l'Hololens. Pour régler ce problème, on a utilisé le package **HoloToolkit** qui fournit des scripts nous permettant d’interagir avec des objets via l'Hololens. Pour utiliser se package, on a dû utiliser la version 2017.4.40f1 d'Unity (HoloToolkit est seulement compatible avec cet version ou d'autre version antérieur).
+On a eu pas mal de problème et beaucoup de temps perdu. L'un des problème était d'apprendre à coder pour l'Hololens. Pour régler ce problème, on a utilisé le package HoloToolkit qui fournit des scripts nous permettant d’interagir avec des objets via l'Hololens. Pour utiliser se package, on a dû utiliser la version 2017.4.40f1 d'Unity (HoloToolkit est seulement compatible avec cet version ou d'autre version antérieur).
 
  
 Mais Le problème majeur était la communication entre le jeu qui se joue sur l'Hololens et le jeu qui se joue sur le PC. On a essayé plusieurs manière. Mais la manière qui a fonctionné est le serveur Web. Même si cet façon marche, il nous a fallu faire quelque modification dans les options du projet.
 
 Voici les modifications à faire : 
-1. dans unity Edit -> Project Settings -> Player -> Publishing Settings
+1. dans Unity, allez sous : Edit -> Project Settings -> Player -> Publishing Settings
+2. Ensuite descendez et vous trouverez sous Capabilities, cochez les case **InternetClient** et **InternetClientServer**
+
+Sans cocher ces cases, quand vous compilerez le projet sur l'Hololens vous ne pourrez pas accéder au serveur Web et faire vos requêtes 
