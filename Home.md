@@ -12,6 +12,12 @@
 > * [Environnement de travail](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#environnement-de-travail)
 > * [Wii Board](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#wii-board)
 > * [Hololens 1](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#hololens-1)
+* [Matériel, logiciel et infrastructure](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#mat%C3%A9riel-logiciel-et-infrastructure)
+> * [Liste matériel](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#r%C3%A9seau)
+> * [Serveur Web](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#serveur-web)
+>> * [Mise en place](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#mise-en-place)
+>> * [Réseau](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#r%C3%A9seau)
+
 ## Introduction
 Notre projet portes ouvertes s'appelle Robocalypse, c'est un combat de boss en 3D aux graphisme cartoonesques. Le jeu se jouera à deux joueurs; un aura une Wii Board et l'autre un Hololens 1.
 
@@ -60,7 +66,7 @@ L'Hololens 1 servira à un joueur de voir et de sélectionner des boosts et des 
 * Access Point, il permet d'avoir une connexion sans fil à notre réseau. Utile pour l'Hololens parce qu'il peut se connecter uniquement au réseau sans fil.
 ## Serveur Web
 pour le serveur Web, on a utilisé une infrastructure Web minimaliste nommée : Express. On a aussi utilisé Visual Studio Code pour la partie codage du serveur.
-### Mis en place
+### Mise en place
 Express utilise Node.js donc il faut l'installer. Voici le lien vers l'installeur de node.js : https://nodejs.org/en/
 On a aussi utilisé Visual Studio Code. Voici un autre lien pour l'installeur de Visual Studio Code : https://code.visualstudio.com/download
 Une fois installé, vous pouvez lancer Visual Studio Code.
