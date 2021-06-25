@@ -94,7 +94,7 @@ console.log(`Example app listening at http://localhost:${port}`)
 })
 ```
 
-8. Ensuite, retournez dans le terminal et ecrivez `node index.js`
+8. Ensuite, retournez dans le terminal et écrivez `node index.js`
 9. Normalement votre serveur c'est lancé et vous pouvez aller dans le navigateur et mettre l'URL (http://localhost:3000)
 10. Le serveur affichera un Hello World ce qui signifie qu'il marche
 
@@ -104,7 +104,10 @@ Pour pouvoir établir la connexion du jeu entre la partie PC et Hololens, il nou
 On a utilisé et configuré une passerelle pour créer notre propre petit réseau
 # Problème rencontré
 ## Hololens
-On a eu pas mal de problème et beaucoup de temps perdu. Le problème majeur était la communication entre le jeu qui se joue sur l'Hololens et le jeu qui se joue sur le PC. On a essayé plusieurs manière. Mais la manière qui a fonctionné est le serveur Web. Même si cet façon marche, il nous a fallu faire quelque modification dans les options du projet.
+On a eu pas mal de problème et beaucoup de temps perdu. L'un des problème était d'apprendre à coder pour l'Hololens. Pour régler ce problème, on a utilisé le package **HoloToolkit** qui fournit des scripts nous permettant d’interagir avec des objets via l'Hololens. Pour utiliser se package, on a dû utiliser la version 2017.4.40f1 d'Unity (HoloToolkit est seulement compatible avec cet version ou d'autre version antérieur).
+
+ 
+Mais Le problème majeur était la communication entre le jeu qui se joue sur l'Hololens et le jeu qui se joue sur le PC. On a essayé plusieurs manière. Mais la manière qui a fonctionné est le serveur Web. Même si cet façon marche, il nous a fallu faire quelque modification dans les options du projet.
 
 Voici les modifications à faire : 
-1. Edit -> Project Settings -> Player -> Publishing Settings
+1. dans unity Edit -> Project Settings -> Player -> Publishing Settings
