@@ -40,11 +40,11 @@ Voici quelques éléments du jeu; Mr. Freeze, le joueur et le décor
 ### Joueur Wii Board
 Le joueur sur la Wii Board sera devant l'écran. Il devra esquiver les attaques du boss à l'aide de la Wii Board. Le personnage, que le joueur contrôlera sur l'écran, sera en face du boss et il tirera sur le boss automatiquement.
 ### Boss
-Le boss aura plusieurs type d'attaque afin de varier le gameplay. Il possèdera un bouclier que seul un type d'arme pourra traverser.
+Le boss aura deux types de visage (bleu et magenta). Les projectiles du joueur devront être de la même couleur que celui-ci pour marquer des points.
 ### Joueur Hololens 1
-Le joueur équipé de l'Hololens 1 sera devant une table vide, grâce au casque de réalité augmentée, il verra des boosts et des armes qu'il pourra sélectionner afin de changer les boosts et les armes de son coéquipier dans le jeu.
+Le joueur équipé de l'Hololens 1 sera devant une table vide, grâce au casque de réalité augmentée, il verra des boosts et des armes qu'il pourra sélectionner afin de changer la couleur des projectiles et de tirer sur les aliments lancés par M.freeze.
 ### Score
-Le score du duo s'incrémentera à chaque fois qu'il touche le boss, attention au bouclier de ce dernier. Le score se décrémentera à chaque fois que le personnage à l'écran se fait toucher par le boss.
+Le score du duo s'incrémentera à chaque fois qu'il détruit un aliment ou qu'il touche le boss, attention à la couleur de ce dernier. Le score se décrémentera à chaque fois que le personnage à l'écran se fait toucher par le boss.
 ## Fonctionnement du jeu
 ### Environnement de travail
 Pour réaliser ce projet, nous avons choisi de créer notre jeu dans Unity, nous créons nos scripts dans Rider ou Visual Studio Code 2019.
