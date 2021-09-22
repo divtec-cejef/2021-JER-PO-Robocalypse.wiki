@@ -65,11 +65,9 @@ Pour réaliser ce projet, nous avons choisi de créer notre jeu dans Unity, nous
 
 Les dessins ont été réalisés sur Adobe Illustrator.
 ### Wii Board
-La Wii Board servira à un joueur de se déplacer dans le jeu. La Wii Board nous offre quatre directions:
+La Wii Board servira à un joueur de se déplacer dans le jeu.:
 * En mettant du poids sur la gauche de la Wii Board, le personnage dans le jeu de déplacera sur la gauche.
 * En mettant du poids sur la droite de la Wii Board, le personnage dans le jeu de déplacera sur la droite.
-* En mettant du poids sur l'avant de la Wii Board, le personnage dans le jeu sautera.
-* En mettant du poids sur l'arrière de la Wii Board, le personnage dans le jeu s'accroupira.
 ### Hololens 1
 L'Hololens 1 servira à un joueur de voir et de sélectionner des boosts et des armes en réalité augmentée. La communication entre le jeu et l'Hololens 1 se fera via un serveur Web.
 # Matériel, logiciel et infrastructure
@@ -115,7 +113,9 @@ console.log(`Example app listening at http://localhost:${port}`)
 ## Réseau
 Pour pouvoir établir la connexion du jeu entre la partie PC et Hololens, il nous fallait notre propre réseau.
 ### Passerelle
-On a utilisé et configuré une passerelle pour créer notre propre petit réseau
+On a utilisé et configuré une passerelle pour créer notre propre petit réseau. la passerelle renvoie sur le réseau de l'école.
+### Access Point
+Comme pour la passerelle, on a du configuré un access point
 # Problème rencontré
 ## Hololens
 On a eu pas mal de problème et beaucoup de temps perdu. L'un des problème était d'apprendre à coder pour l'Hololens. Pour régler ce problème, on a utilisé le package HoloToolkit qui fournit des scripts nous permettant d’interagir avec des objets via l'Hololens. Pour utiliser se package, on a dû utiliser la version 2017.4.40f1 d'Unity (HoloToolkit est seulement compatible avec cet version ou d'autre version antérieur).
