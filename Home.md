@@ -38,11 +38,25 @@ Voici quelques éléments du jeu; Mr. Freeze, le joueur et le décor
 
 ## Déroulement du jeu
 ### Joueur Wii Board
-Le joueur sur la Wii Board sera devant l'écran. Il devra esquiver les attaques du boss à l'aide de la Wii Board. Le personnage, que le joueur contrôlera sur l'écran, sera en face du boss et il tirera sur le boss automatiquement.
+Vous ne pouvez pas cliquer sur le bouton « Jouer » tant que la personne avec l’HoloLens n’a pas fini son petit tutoriel qui consiste à appuyer 3 fois sur une cible.
+La personne qui joue avec la Wii Board doit attendre que vous appuyez sur le bouton « Jouer » du menu et seulement ensuite elle se place sur la Wii Board.
+Ensuite la partie se lance, la personne esquive grâce à la Wii Board. Elle doit communiquer à son partenaire si un obstacle lui barre la route ou si le visage du boss change de couleur.
+Leur but est de marquer le plus de point. Pour y arriver, ils peuvent détruire des obstacles et tirer sur le boss (le tir est automatique, il faut seulement mettre la bonne couleur).
+À la fin du temps, le boss explose et on est amené sur le menu des scores. Pour retourner au menu principal, il faut cliquer sur le hublot.
 ### Boss
 Le boss aura deux types de visage (bleu et magenta). Les projectiles du joueur devront être de la même couleur que celui-ci pour marquer des points.
 ### Joueur Hololens 1
-Le joueur équipé de l'Hololens 1 sera devant une table vide, grâce au casque de réalité augmentée, il verra des boosts et des armes qu'il pourra sélectionner afin de changer la couleur des projectiles et de tirer sur les aliments lancés par M.freeze.
+La personne met le casque et la partie commencera quand elle aura fait son tutoriel qui consiste à appuyer 3 fois sur une cible.
+Dès que la personne terminée, elle change de vue et elle voit les différents objets devant elle.
+La personne doit écouter ce que son coéquipier lui demande pour pouvoir marquer le plus de point
+La personne peut toucher les différents objets tels que : 
+* La carotte avec une cible, permet de détruire les carottes
+* La pizza avec une cible, permet de détruire les pizzas en face du joueur
+* La batterie bleue, change la couleur du tir en bleu (permet de marquer des points si le visage du boss est lui aussi bleu)
+* La batterie rouge, change la couleur du tir en rouge (permet de marquer des points si le visage du boss est lui aussi rouge)
+
+Quand le temps est écoulé, le joueur est ramené au menu avec le tutoriel de la cible.
+
 ### Score
 Le score du duo s'incrémentera à chaque fois qu'il détruit un aliment ou qu'il touche le boss, attention à la couleur de ce dernier. Le score se décrémentera à chaque fois que le personnage à l'écran se fait toucher par le boss.
 ## Fonctionnement du jeu
