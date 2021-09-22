@@ -115,7 +115,7 @@ Pour pouvoir établir la connexion du jeu entre la partie PC et Hololens, il nou
 ### Passerelle
 On a utilisé et configuré une passerelle pour créer notre propre petit réseau. la passerelle renvoie sur le réseau de l'école.
 ### Access Point
-Comme pour la passerelle, on a du configuré un access point
+Comme pour la passerelle, on a du configuré un access point. il nous permet de pouvoir connecté, sans câble, l'HoloLens et le Nuc sur le réseau Robocalypse 
 # Problème rencontré
 ## Hololens
 On a eu pas mal de problème et beaucoup de temps perdu. L'un des problème était d'apprendre à coder pour l'Hololens. Pour régler ce problème, on a utilisé le package HoloToolkit qui fournit des scripts nous permettant d’interagir avec des objets via l'Hololens. Pour utiliser se package, on a dû utiliser la version 2017.4.40f1 d'Unity (HoloToolkit est seulement compatible avec cet version ou d'autre version antérieur).
