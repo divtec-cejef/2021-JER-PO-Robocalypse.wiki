@@ -19,7 +19,7 @@ Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autou
 En ouvrant Unity 2017, vous vous retrouverez dans cette interface:
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/interface.png?token=AQXB25NYNZ5F5YBFS45BL5TBLVDXU)
 
-# Création d'un objet 3D
+## Création d'un objet 3D
 Rendez-vous sur la partie gauche de l'interface, faites un clic droit puis sélectionnez "3d object > Cube"
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/creer%20cube.png?token=AQXB25NEVJNNDSZS3ZGZ6W3BLVEEE)
 
@@ -31,12 +31,26 @@ Votre cube a été créé.
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/parametres_camera.png?token=AQXB25NMY5HEDTIKH7Y5SILBLVFV4)
 
 
-# Player settings
+## Player settings
 1. Dans file > Build Settings
 2. Cliquer sur Player Settings
 3. Dans Publishing Settings > activer la capacité Bluetooth et SpatialPerception
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings.png?token=AQXB25LVRTM6LKSSKNDYCYLBLVGHM)
 
 4. Dans XR Settings > activer Virtual Reality Supported
+
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings_2.png?token=AQXB25IY333Y56VJGXDQUC3BLVGJW)
+
+## Lancement du projet dans le casque Hololens à l'aide de Visual Studio
+1. Depuis Unity, ouvrir à nouveau l'onglet file > Build Settings
+2. Sélectionner le SDK et la version de Visual Studio installée
+3. Cliquer sur **Build**
+4. Dans le dossier généré > ouvrir le fichier **.sln** > sélectionner Release / x86 / Device
+5. Brancher l'Hololens au PC
+6. Sélectionner la flèche verte "Device" et remplacer par "Hololens"
+7. Clic droit dans la fenêtre du fichier > Déployer
+![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
+
+## Conclusion
+Un cube est alors visible à travers l'Hololens.
 
