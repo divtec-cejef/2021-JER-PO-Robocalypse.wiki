@@ -16,5 +16,27 @@ Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autou
 * Visual Studio: [https://developer.microsoft.com/fr-fr/windows/downloads/](https://developer.microsoft.com/fr-fr/windows/downloads/)
 
 ## Création d'un cube dans Unity
-Vous vous retrouverez dans cette interface:
+En ouvrant Unity 2017, vous vous retrouverez dans cette interface:
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/interface.png?token=AQXB25NYNZ5F5YBFS45BL5TBLVDXU)
+
+# Création d'un objet 3D
+Rendez-vous sur la partie gauche de l'interface, faites un clic droit puis sélectionnez "3d object > Cube"
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/creer%20cube.png?token=AQXB25NEVJNNDSZS3ZGZ6W3BLVEEE)
+
+Votre cube a été créé.
+# Paramètres camera
+1. Paramètre Clear Flags > Solid Color
+2. Paramètre Background > NOIR
+3. Paramètre Clipping Planes Near > 0.85
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/parametres_camera.png?token=AQXB25NMY5HEDTIKH7Y5SILBLVFV4)
+
+
+# Player settings
+1. Dans file > Build Settings
+2. Cliquer sur Player Settings
+3. Dans Publishing Settings > activer la capacité Bluetooth et SpatialPerception
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings.png?token=AQXB25LVRTM6LKSSKNDYCYLBLVGHM)
+
+4. Dans XR Settings > activer Virtual Reality Supported
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings_2.png?token=AQXB25IY333Y56VJGXDQUC3BLVGJW)
+
