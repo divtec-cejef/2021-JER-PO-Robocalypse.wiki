@@ -29,5 +29,22 @@ La Wii Balance Board ou WiiBoard est un accessoire en forme de pèse-personne é
 ### Connecté la WiiBoard
 1. Allez dans les paramètres -> système -> Bluetooth et autres paramètres d’appareils 
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1-Param%C3%A8treBluetooth.PNG)
-2. test
+2. Vérifiez qu’il n’y ait pas d’appareil ayant un nom avec « Nintendo ». S’il y en a supprimez-les
+3. Ensuite, allez dans le panneau de configuration et marquez dans la barre de recherche « Bluetooth »
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape3-PanneauxDeConfigurationAddP%C3%A9riph%C3%A9rique.PNG)
+4. Cliquez sur « ajouter un périphérique Bluetooth »
+5. Ensuite cliquez sur le bouton rouge de la Wii Board
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape5-BoutonSyncWiiBoard.PNG)
+6. Vous verrez apparaître la Wii Board, Sélectionnez la et cliquez sur suivant
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape6-AjouterUnP%C3%A9riph%C3%A9rique.PNG)
+7. On vous demandera un code PIN, ne mettez rien et cliquez sur suivant
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape7-CodePinWiiBoard.PNG)
+8. Une installation se lance, attendez que l’installation se finisse. La fenêtre se fermera toute seule
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape8-InstallationP%C3%A9riph%C3%A9rique.PNG)
+9. L'installation terminée, allez sur le bureau et lancez le raccourci « WiiBalanceWalker.exe »
+10. Une fois le programme lancé, cliquez sur « Connect To Wii Balance Board »
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape10-ConnectWiiBoard.PNG)
+11. Maintenant la Wii Board est connectée. Vérifiez que dans « Balance Ratio Triggers Left / Right » la valeur 15 s’y trouve
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape11-SetValueTrigger.PNG)
+
 ## Conclusion
