@@ -74,6 +74,8 @@ Voilà, votre script est mis et opérationnel
 
 
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1App-BuildSettings.PNG)
+
+
 2. Une fenêtre s’ouvre, cliquez sur « Add Open Scenes »
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape2App-AddScenes.PNG)
 3. Ensuite, vérifiez bien que sous « Plateform » est bien sélectionné « PC, Mac & Linux Standalone. Après appuyez sur Build et choisissez un dossier où mettre le jeu. 
