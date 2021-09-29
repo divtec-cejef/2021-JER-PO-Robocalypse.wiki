@@ -17,4 +17,4 @@ Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autou
 
 ## Création d'un cube dans Unity
 Vous vous retrouverez dans cette interface:
-![Interface Unity Hub](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/doc-hololens/interface.png)
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/interface.png?token=AQXB25NYNZ5F5YBFS45BL5TBLVDXU)
