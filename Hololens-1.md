@@ -12,4 +12,5 @@ Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autou
 
 ## Installation
 * Unity Hub [https://unity3d.com/fr/get-unity/download](https://unity3d.com/fr/get-unity/download)
-* 
+* * Version 2017.4.40f: [unityhub://2017.4.40f1/6e14067f8a9a](unityhub://2017.4.40f1/6e14067f8a9a)
+* Visual Studio: [https://developer.microsoft.com/fr-fr/windows/downloads/](https://developer.microsoft.com/fr-fr/windows/downloads/)
