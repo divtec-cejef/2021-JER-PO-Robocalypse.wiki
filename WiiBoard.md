@@ -1,4 +1,6 @@
 # Projet de base WiiBoard
+## Table des matières
+* [Introduction](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard/Introduction)
 ## Introduction
 La Wii Balance Board ou Wii Board est un accessoire en forme de pèse-personne électronique conçu par Nintendo pour les consoles de jeu vidéo Wii et Wii U. Nous allons vous montrer comment connecter la Wii Board à un PC et comment l'utiliser sur un projet Unity.
 ## Matériel
