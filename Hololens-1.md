@@ -7,4 +7,9 @@ L'Hololens est un casque de réalité augmentée créé par Microsoft. Il permet
 Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autour.
 
 ## Matériel
+* PC
+* Casque Hololens 1
 
+## Installation
+* Unity Hub [https://unity3d.com/fr/get-unity/download](https://unity3d.com/fr/get-unity/download)
+* 
