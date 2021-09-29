@@ -46,4 +46,6 @@ La Wii Balance Board ou Wii Board est un accessoire en forme de pèse-personne �
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape10-ConnectWiiBoard.PNG)
 11. Maintenant la Wii Board est connectée. Vérifiez que dans « Balance Ratio Triggers Left / Right » la valeur 15 s’y trouve
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape11-SetValueTrigger.PNG)
+12. Pour activer les mouvements de la Wii Board, il ne faut pas oublier de décochez la case « Disable All Actions »
+
 ## Conclusion
