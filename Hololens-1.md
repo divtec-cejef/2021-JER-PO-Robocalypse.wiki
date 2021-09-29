@@ -2,6 +2,12 @@
 
 ## Table des matières
 * [Introduction](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Introduction)
+* [Matériel](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Matériel)
+* [Installation](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Installation)
+* [Ouverture d'unity](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Ouverture-d-Unity)
+* [Création d'un objet 3D](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Création-d-un-objet-3D)
+
+* [Introduction](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Introduction)
 ## Introduction
 L'Hololens est un casque de réalité augmentée créé par Microsoft. Il permet de visualiser des éléments holographiques et d’interagir avec ceux-ci.
 Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autour.
@@ -15,11 +21,11 @@ Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autou
 * * Version 2017.4.40: https://unity3d.com/fr/get-unity/download/archive
 * Visual Studio: [https://developer.microsoft.com/fr-fr/windows/downloads/](https://developer.microsoft.com/fr-fr/windows/downloads/)
 
-## Création d'un cube dans Unity
+## Ouverture d Unity
 En ouvrant Unity 2017, vous vous retrouverez dans cette interface:
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/interface.png?token=AQXB25NYNZ5F5YBFS45BL5TBLVDXU)
 
-## Création d'un objet 3D
+## Création d un objet 3D
 Rendez-vous sur la partie gauche de l'interface, faites un clic droit puis sélectionnez "3d object > Cube"
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/creer%20cube.png?token=AQXB25NEVJNNDSZS3ZGZ6W3BLVEEE)
 
@@ -41,7 +47,7 @@ Votre cube a été créé.
 
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings_2.png?token=AQXB25IY333Y56VJGXDQUC3BLVGJW)
 
-## Lancement du projet dans le casque Hololens à l'aide de Visual Studio
+## Lancement du projet dans le casque Hololens à l aide de Visual Studio
 1. Depuis Unity, ouvrir à nouveau l'onglet file > Build Settings
 2. Sélectionner le SDK et la version de Visual Studio installée
 3. Cliquer sur **Build**
