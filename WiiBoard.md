@@ -22,10 +22,64 @@ La Wii Balance Board ou Wii Board est un accessoire en forme de pèse-personne �
 * Wii Balance Walker ([https://github.com/lshachar/WiiBalanceWalker/releases/tag/v0.5](https://github.com/lshachar/WiiBalanceWalker/releases/tag/v0.5))
 ## Création du projet Unity utilisant la Wii Board
 ### Créer le projet Unity
-1. 
+1. Ouvrez Unity Hub
+2. Cliquez sur « New » 
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1Projet-CreateNew.PNG)
+3. Dans Templates et Mettez 3D. Donnez un nom au projet et choisissez où le sauvegarder. Ensuite, cliquez sur « CREATE »
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape2Projet-Template.PNG)
+4. Après avoir cliqué sur « CREATE », le projet est créé et se lance automatiquement
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape3Projet-R%C3%A9sultat.png)
 ### Créer un objet
+1. Allez dans GameObject -> 3D Object -> Cube
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1Objet-Cr%C3%A9erCube.PNG)
+2. Voilà, Le cube est crée et mis au milieu de votre scène
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape2Objet-CubeEstCr%C3%A9%C3%A9.PNG)
 ### Mettre un script sur l'objet
+
+1. Aller dans le dossier Asset et faites un clic droit -> Create -> Folder. Appellez-le « Script »
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1Script-DossierScript.PNG)
+2. Allez dans le dossier que vous venez de créer. Et cet fois faites clic droit -> Create -> C# Script. Appellez-le MovePlayer
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape2Script-Cr%C3%A9erScript.PNG)
+3. Ouvrez-le, effacez tout et copier-coller le code suivant dedans :
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class MovePlayer : MonoBehaviour
+{
+    // Vitesse de déplacement du personnage
+    public float speed = 6f;
+    
+    void Update()
+    {
+        // Déplace le joueur si il appuie sur les touche de déplacement horizontal
+        Vector3 horizontal = new Vector3(Input.GetAxis("Horizontal"), 0, 0);
+        transform.Translate(Time.deltaTime * speed * horizontal);
+    }
+}
+```
+ensuite sauvegardez (CTRL + S) et fermez la fenêtre
+4. Cliquez sur le cube. À droite, descendez en tout en bas de la scroll bar et cliquez sur « Add Component »
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape5Script-AddCompenent.PNG)
+5. Mettez dans la barre de recherche « MovePlayer », et double cliquez sur le Script « MovePlayer »
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape6Script-SearchScript.PNG)
+Voilà, votre script est mis et opérationnel
+
 ### Créer l'application
+
+1. Aller dans File -> Build Settings…
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1App-BuildSettings.PNG)
+2. Une fenêtre s’ouvre, cliquez sur « Add Open Scenes »
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape2App-AddScenes.PNG)
+3. Ensuite, vérifiez bien que sous « Plateform » est bien sélectionné « PC, Mac & Linux Standalone. Après appuyez sur Build et choisissez un dossier où mettre le jeu. 
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape3-PlateformBuild.PNG)
+4. Vous obtiendrez ceci :
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape4App-R%C3%A9sultat.PNG)
+
+Si vous exécutez le « NomDeVotreProjet.exe », le jeu se lancera mais attendez !!! Connecter la Wii Board d’abord.
+
+
 ### Connecté la Wii Board
 1. Allez dans les paramètres -> système -> Bluetooth et autres paramètres d’appareils 
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1-Param%C3%A8treBluetooth.PNG)
@@ -48,4 +102,6 @@ La Wii Balance Board ou Wii Board est un accessoire en forme de pèse-personne �
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape11-SetValueTrigger.PNG)
 12. Pour activer les mouvements de la Wii Board, il ne faut pas oublier de décochez la case « Disable All Actions »
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape12-DisableAllActions.PNG)
+
+Maintenant vous pouvez lancer l’exécutable que vous avez créer précédemment ([Créer l'application](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#cr%C3%A9er-lapplication))
 ## Conclusion
