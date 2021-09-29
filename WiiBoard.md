@@ -20,6 +20,9 @@ La Wii Balance Board ou WiiBoard est un accessoire en forme de pèse-personne é
 * Wii Balance Walker ([https://github.com/lshachar/WiiBalanceWalker/releases/tag/v0.5](https://github.com/lshachar/WiiBalanceWalker/releases/tag/v0.5))
 ## Création du projet Unity utilisant la WiiBoard
 ### Créer le projet Unity
+1. 
 ### Créer un objet
 ### Mettre un script sur l'objet
 ### Créer l'application
+### Connecté la WiiBoard
+## Conclusion
