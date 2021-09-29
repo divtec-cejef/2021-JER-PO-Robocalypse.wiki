@@ -5,9 +5,14 @@
 * [Matériel](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Matériel)
 * [Installation](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Installation)
 * [Ouverture d'unity](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Ouverture-d-Unity)
-* [Création d'un objet 3D](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Création-d-un-objet-3D)
 
-* [Introduction](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Introduction)
+* [Création et visualisation d'un cube dans l'Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Création-et-visualisation-d-un-cube-dans-l-hololens)
+  * [Création d'un objet 3D](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Création-d-un-objet-3D)
+  * [Modification des player settings](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Player-settings)
+  * [Lancement du projet dans le casque](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Lancement-du-projet-dans-le-casque-Hololens-à-l-aide-de-Visual-Studio)
+* [Conclusion](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Conclusion)
+
+
 ## Introduction
 L'Hololens est un casque de réalité augmentée créé par Microsoft. Il permet de visualiser des éléments holographiques et d’interagir avec ceux-ci.
 Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autour.
@@ -21,9 +26,13 @@ Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autou
 * * Version 2017.4.40: https://unity3d.com/fr/get-unity/download/archive
 * Visual Studio: [https://developer.microsoft.com/fr-fr/windows/downloads/](https://developer.microsoft.com/fr-fr/windows/downloads/)
 
+
 ## Ouverture d Unity
 En ouvrant Unity 2017, vous vous retrouverez dans cette interface:
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/interface.png?token=AQXB25NYNZ5F5YBFS45BL5TBLVDXU)
+
+
+# Création et visualisation d un cube dans l Hololens
 
 ## Création d un objet 3D
 Rendez-vous sur la partie gauche de l'interface, faites un clic droit puis sélectionnez "3d object > Cube"
