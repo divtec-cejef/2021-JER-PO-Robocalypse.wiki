@@ -45,10 +45,9 @@ Votre cube a été créé.
 1. Depuis Unity, ouvrir à nouveau l'onglet file > Build Settings
 2. Sélectionner le SDK et la version de Visual Studio installée
 3. Cliquer sur **Build**
-4. Dans le dossier généré > ouvrir le fichier **.sln** > sélectionner Release / x86 / Device
-5. Brancher l'Hololens au PC
-6. Sélectionner la flèche verte "Device" et remplacer par "Hololens"
-7. Clic droit dans la fenêtre du fichier > Déployer
+4. Brancher l'Hololens au PC
+5. Dans le dossier généré > ouvrir le fichier **.sln** > sélectionner Release / x86 / Device
+6. Clic droit dans la fenêtre du fichier > Déployer
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
 
 ## Conclusion
