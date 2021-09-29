@@ -71,6 +71,8 @@ Voilà, votre script est mis et opérationnel
 ### Créer l'application
 
 1. Aller dans File -> Build Settings…
+
+
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1App-BuildSettings.PNG)
 2. Une fenêtre s’ouvre, cliquez sur « Add Open Scenes »
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape2App-AddScenes.PNG)
