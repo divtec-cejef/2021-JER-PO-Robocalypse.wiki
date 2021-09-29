@@ -8,6 +8,8 @@
   * [Créer un objet](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#cr%C3%A9er-le-projet-unity)
   * [Mettre un script sur l'objet](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#mettre-un-script-sur-lobjet)
   * [Créer l'application](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#cr%C3%A9er-lapplication)
+  * [Connecté la WiiBoard](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#connect%C3%A9-la-wiiboard)
+* [Conclusion](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#conclusion)
 ## Introduction
 La Wii Balance Board ou WiiBoard est un accessoire en forme de pèse-personne électronique conçu par Nintendo pour les consoles de jeu vidéo Wii et Wii U. Nous allons vous montrer comment connecter la WiiBoard à un PC et comment l'utiliser sur un projet Unity.
 ## Matériel
