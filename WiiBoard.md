@@ -64,6 +64,8 @@ ensuite sauvegardez (CTRL + S) et fermez la fenêtre
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape5Script-AddCompenent.PNG)
 5. Mettez dans la barre de recherche « MovePlayer », et double cliquez sur le Script « MovePlayer »
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape6Script-SearchScript.PNG)
+
+
 Voilà, votre script est mis et opérationnel
 
 ### Créer l'application
