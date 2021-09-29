@@ -27,4 +27,7 @@ La Wii Balance Board ou WiiBoard est un accessoire en forme de pèse-personne é
 ### Mettre un script sur l'objet
 ### Créer l'application
 ### Connecté la WiiBoard
+1. Allez dans les paramètres -> système -> Bluetooth et autres paramètres d’appareils 
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape1-Param%C3%A8treBluetooth.PNG)
+2. test
 ## Conclusion
