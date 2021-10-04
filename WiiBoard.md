@@ -110,4 +110,4 @@ Si vous exécutez le « NomDeVotreProjet.exe », le jeu se lancera mais attendez
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape12-2DisableAllActions.PNG)
 12. Ne fermez surtout pas la fenêtre et Maintenant vous pouvez lancer l’exécutable que vous avez créer précédemment ([Créer l'application](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#cr%C3%A9er-lapplication))
 ## Conclusion
-Vous pouvez visionnez le résultat sous : 2021-JER-PO-Robocalypse/2021-JER-PO-Robocalypse/Documentation/**RésultatWiiBoardTestProjet.webm **
+Vous pouvez visionnez avec cet vidéo : [WiiBoardTest](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/R%C3%A9sultatWiiBoardTestProjet.webm)
