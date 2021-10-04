@@ -95,7 +95,7 @@ Si vous exécutez le « NomDeVotreProjet.exe », le jeu se lancera mais attendez
 4. Cliquez sur « ajouter un périphérique Bluetooth »
 5. Ensuite cliquez sur le bouton rouge de la Wii Board
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape5-BoutonSyncWiiBoard.PNG)
-6. Vous verrez apparaître la Wii Board, Sélectionnez la et cliquez sur suivant
+6. Vous verrez apparaître la Wii Board, Sélectionnez la et cliquez sur suivant (le nom est Nintendo xxx-xxx-xx ou Périphérique d'entrée)
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape6-AjouterUnP%C3%A9riph%C3%A9rique.PNG)
 7. On vous demandera un code PIN, ne mettez rien et cliquez sur suivant
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape7-CodePinWiiBoard.PNG)
