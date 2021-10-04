@@ -43,6 +43,7 @@ Votre cube a été créé.
 1. Paramètre Clear Flags > Solid Color
 2. Paramètre Background > NOIR
 3. Paramètre Clipping Planes Near > 0.85
+4. Le cube doit se trouver dans le "champ de vision" de la caméra (limites grises)
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/parametres_camera.png?token=AQXB25NMY5HEDTIKH7Y5SILBLVFV4)
 
 
