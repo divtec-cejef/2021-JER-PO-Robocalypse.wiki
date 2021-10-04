@@ -111,4 +111,4 @@ Si vous exécutez le « NomDeVotreProjet.exe », le jeu se lancera mais attendez
 
 Maintenant vous pouvez lancer l’exécutable que vous avez créer précédemment ([Créer l'application](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#cr%C3%A9er-lapplication))
 ## Conclusion
-Vous pouvez visionnez le résultat sous : 2021-JER-PO-Robocalypse/2021-JER-PO-Robocalypse/Documentation/RésultatWiiBoardTestProjet.webm 
+Vous pouvez visionnez le résultat sous : 2021-JER-PO-Robocalypse/2021-JER-PO-Robocalypse/Documentation/**RésultatWiiBoardTestProjet.webm **
