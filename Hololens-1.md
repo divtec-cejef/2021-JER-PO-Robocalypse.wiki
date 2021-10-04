@@ -68,6 +68,6 @@ Votre cube a été créé.
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
 
 ## Conclusion
-Un cube est alors visible à travers l'Hololens.
+Un cube est alors visible à travers l'Hololens: il est possible de se déplacer autour de celui-ci.
 
 Notre projet est disponible sur la branche main de ce Github. Le dossier [PO-SAJ-Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/tree/main/2021-JER-PO-Robocalypse/PO-SAJ-Hololens) contient le projet Hololens créé pour les portes ouvertes.
