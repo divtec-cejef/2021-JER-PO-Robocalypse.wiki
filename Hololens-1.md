@@ -70,3 +70,4 @@ Votre cube a été créé.
 ## Conclusion
 Un cube est alors visible à travers l'Hololens.
 
+Notre projet est disponible sur la branche main de ce Github. Le dossier [PO-SAJ-Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/tree/main/2021-JER-PO-Robocalypse/PO-SAJ-Hololens) contient le projet Hololens créé pour les portes ouvertes.
