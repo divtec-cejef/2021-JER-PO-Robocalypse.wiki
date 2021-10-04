@@ -99,7 +99,7 @@ Si vous exécutez le « NomDeVotreProjet.exe », le jeu se lancera mais attendez
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape6-AjouterUnP%C3%A9riph%C3%A9rique.PNG)
 7. On vous demandera un code PIN, ne mettez rien et cliquez sur suivant
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape7-CodePinWiiBoard.PNG)
-8. Une installation se lance, attendez que l’installation se finisse. La fenêtre se fermera toute seule
+8. Une installation se lance, attendez que l’installation se finisse. La fenêtre se fermera toute seule. Si se n'est pas le cas, réessayez depuis le début
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape8-InstallationP%C3%A9riph%C3%A9rique.PNG)
 9. L'installation terminée, allez sur le bureau et lancez le raccourci « WiiBalanceWalker.exe »
 10. Une fois le programme lancé, cliquez sur « Connect To Wii Balance Board »
@@ -108,7 +108,6 @@ Si vous exécutez le « NomDeVotreProjet.exe », le jeu se lancera mais attendez
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape11-SetValueTrigger.PNG)
 12. Pour activer les mouvements de la Wii Board, il ne faut pas oublier de décochez la case « Disable All Actions »
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape12-DisableAllActions.PNG)
-
-Maintenant vous pouvez lancer l’exécutable que vous avez créer précédemment ([Créer l'application](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#cr%C3%A9er-lapplication))
+12. Ne fermez surtout pas la fenêtre et Maintenant vous pouvez lancer l’exécutable que vous avez créer précédemment ([Créer l'application](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/WiiBoard#cr%C3%A9er-lapplication))
 ## Conclusion
 Vous pouvez visionnez le résultat sous : 2021-JER-PO-Robocalypse/2021-JER-PO-Robocalypse/Documentation/**RésultatWiiBoardTestProjet.webm **
