@@ -126,6 +126,8 @@ Comme pour la passerelle, on a du configuré un access point. il nous permet de 
 Pour mettre en place le jeu, vous pouvez télécharger [l'exécutable pour PC](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/tree/main/2021-JER-PO-Robocalypse/exe/Robocalypse%20PC) et lancez le Robocalypse-3d.exe
 
 Vous devez aussi télécharger la partie HoloLens du jeu ([ici](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/tree/main/2021-JER-PO-Robocalypse/exe/Robocalypse%20HoloLens)), ensuite vous pouvez mettre l'application sur l'HoloLens (si vous ne savez pas comment faire : [ici](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1#Lancement-du-projet-dans-le-casque-Hololens-%C3%A0-l-aide-de-Visual-Studio))
+
+Ensuite suivez la documentation pour la [mise en route du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/PO2021-SAJ-Robocalypse-DocTecSansRaccourci.docx)
 # Problème rencontré
 ## Hololens
 On a eu pas mal de problème et beaucoup de temps perdu. L'un des problème était d'apprendre à coder pour l'Hololens. Pour régler ce problème, on a utilisé le package HoloToolkit qui fournit des scripts nous permettant d’interagir avec des objets via l'Hololens. Pour utiliser se package, on a dû utiliser la version 2017.4.40f1 d'Unity (HoloToolkit est seulement compatible avec cet version ou d'autre version antérieur).
