@@ -92,7 +92,7 @@ Si vous exécutez le « NomDeVotreProjet.exe », le jeu se lancera mais attendez
 2. Vérifiez qu’il n’y ait pas d’appareil ayant un nom avec « Nintendo ». S’il y en a supprimez-les
 3. Ensuite, allez dans le panneau de configuration et marquez dans la barre de recherche « Bluetooth »
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape3-PanneauxDeConfigurationAddP%C3%A9riph%C3%A9rique.PNG)
-4. Cliquez sur « ajouter un périphérique Bluetooth »
+4. À partir de là, vous devez faire les prochaines étapes rapidement (vous avez quand même le temps) pour que la WiiBoard ne se déconnecte pas en route. Cliquez sur « ajouter un périphérique Bluetooth » 
 5. Ensuite cliquez sur le bouton rouge de la Wii Board
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape5-BoutonSyncWiiBoard.PNG)
 6. Vous verrez apparaître la Wii Board, Sélectionnez la et cliquez sur suivant (le nom est Nintendo xxx-xxx-xx ou Périphérique d'entrée)
