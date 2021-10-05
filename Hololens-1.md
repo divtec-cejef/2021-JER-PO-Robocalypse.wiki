@@ -31,12 +31,15 @@ Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autou
 ## Ouverture d Unity
 En ouvrant Unity 2017, vous vous retrouverez dans cette interface:
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/interface.png?token=AQXB25NYNZ5F5YBFS45BL5TBLVDXU)
-
+Il est possible que la caméra et la lumière par défaut ne soient pas visibles.
 
 # Création et visualisation d un cube dans l Hololens
 
 ## Création d un objet 3D
-Rendez-vous sur la partie gauche de l'interface, faites un clic droit puis sélectionnez "3d object > Cube"
+Rendez-vous sur la partie gauche de l'interface, faites un clic droit puis sélectionnez "3d object > Cube".
+Si la caméra et la lumière ne sont pas présents, ajoutez les:
+* Faites un clic droit sur la partie gauche de l'interface, puis "camera"
+* Faites un nouveau clic droit sur la partie gauche de l'interface, puis sélectionnez "Light > Directional light"
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/creer%20cube.png?token=AQXB25NEVJNNDSZS3ZGZ6W3BLVEEE)
 
 Votre cube a été créé.
