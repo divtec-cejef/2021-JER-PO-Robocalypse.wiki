@@ -61,10 +61,10 @@ Votre cube a été créé.
 
 ## Lancement du projet dans le casque Hololens à l aide de Visual Studio
 1. Depuis Unity, ouvrir à nouveau l'onglet file > Build Settings
-2. Sélectionner le SDK et la version de Visual Studio installée
-3. Cliquer sur **Build**
+2. Sélectionner le SDK et la version de Visual Studio installée (ici 2017)
+3. Cliquer sur **Build**. Après un temps de chargement, le dossier dans lequel le build s'est effectué va s'ouvrir.
 4. Brancher l'Hololens au PC
-5. Dans le dossier généré > ouvrir le fichier **.sln** > sélectionner Release / x86 / Device
+5. Dans le dossier qui a été ouvert après le build, ouvrir le fichier **.sln**. Une fois dans Visual Studio, sélectionner Release / x86 / Device
 6. Clic droit dans la fenêtre du fichier > Déployer
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
 
