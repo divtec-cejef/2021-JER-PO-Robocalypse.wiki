@@ -15,11 +15,11 @@
 * [Matériel, logiciel et infrastructure](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#mat%C3%A9riel-logiciel-et-infrastructure)
   * [Liste matériel](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#r%C3%A9seau)
   * [Serveur Web](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#serveur-web)
-* [Mise en place](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#mise-en-place-du-jeu)
     * [Mise en place](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#mise-en-place)
   * [Réseau](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#r%C3%A9seau)
   * [Passerelle](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#passerelle)
   * [Access Point](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#access-point)
+* [Mise en place du jeu](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#mise-en-place-du-jeu)
 * [Problème recontré](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#probl%C3%A8me-rencontr%C3%A9)
   * [Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki#hololens)
 
