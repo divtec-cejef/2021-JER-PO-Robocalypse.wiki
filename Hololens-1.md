@@ -52,7 +52,7 @@ Votre cube a été créé.
 1. Dans file > Build Settings
 2. Cliquer sur Player Settings
 3. Dans Publishing Settings > activer la capacité Bluetooth et SpatialPerception
-4. Dans **Other settings** > configuration changer l'option "scripting backend" de IL2CPP à .NET
+4. Dans **Other settings** > configuration changer l'option "scripting backend": remplacer IL2CPP par **.NET**
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings.png?token=AQXB25LVRTM6LKSSKNDYCYLBLVGHM)
 
 4. Dans XR Settings > activer Virtual Reality Supported
