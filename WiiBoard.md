@@ -60,6 +60,8 @@ public class MovePlayer : MonoBehaviour
 }
 ```
 ensuite sauvegardez (CTRL + S) et fermez la fenêtre
+
+
 4. Cliquez sur le cube. À droite, descendez en tout en bas de la scroll bar et cliquez sur « Add Component »
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/WiiBoard/Etape5Script-AddCompenent.PNG)
 5. Mettez dans la barre de recherche « MovePlayer », et double cliquez sur le Script « MovePlayer »
