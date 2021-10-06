@@ -58,10 +58,12 @@ Votre cube a été créé.
 1. Dans file > Build Settings
 2. Dans la liste des plateformes disponibles, sélectionner "Universal Studio Platform"
 3. CLiquer sur "Open download page"
-image build settings
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/build%20settings.png)
+___
 4. Ce lien vous mènera sur cette page:
-image universal 
-5 Fermer ensuite Unity.
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/universal%20windows%20platform.png)
+___
+5. Fermer ensuite Unity.
 6. Une fois le téléchargement terminé, cliquer sur celui-ci pour lancer l'installation
 7. Une fois l'installation terminée, ouvrir le projet Unity à nouveau  
 
