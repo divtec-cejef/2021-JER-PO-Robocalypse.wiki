@@ -107,7 +107,7 @@ ___
 13. 
 ## Trouver le code pin de l Hololens
 * Vérifier si l'HoloLens est connecté au Wifi, sinon se connecter au réseau **DIVTEC-EXT**
-* Pour trouver le code pin dans l'Hololens, se rendre dans **Settings/Update&Security/For developers.** et cliquer sur pair
+* Pour trouver le code pin dans l'Hololens, se rendre dans **Settings/Update&Security/For developers.** et cliquer sur **pair**
 
 ## Conclusion
 Un cube est alors visible à travers l'Hololens: il est possible de se déplacer autour de celui-ci.
