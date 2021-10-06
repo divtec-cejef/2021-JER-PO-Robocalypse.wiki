@@ -86,12 +86,11 @@ image visual studio 2017
 image visual studio20172
 9. Attendre la fin de l'installation
 image vs sdk
-___
+
 10. Une fois dans Visual Studio, sélectionner Release / x86 / Device
 11. Clic droit dans la fenêtre du fichier > Déployer
-12. Un code pin vous sera demandé.
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
-
+12. Un code pin vous sera demandé.
 ## Conclusion
 Un cube est alors visible à travers l'Hololens: il est possible de se déplacer autour de celui-ci.
 
