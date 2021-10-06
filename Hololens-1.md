@@ -110,6 +110,10 @@ ___
   * Si vous n'y arrivez pas, connectez-vous à DIVTEC-HOTSPOT
 * Pour trouver le code pin dans l'Hololens, se rendre dans **Settings/Update&Security/For developers.** et cliquer sur **pair**
 ![](https://us.v-cdn.net/6026774/uploads/editor/1b/7hjxeuc4iwff.png)
+___
+* Entrer ensuite le code PIN dans Visual Studio. Le build se lancera ensuite.
+
+
 ## Conclusion
 Un cube est alors visible à travers l'Hololens: il est possible de se déplacer autour de celui-ci.
 
