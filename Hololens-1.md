@@ -32,6 +32,11 @@ Télécharger la version 2017: [https://visualstudio.microsoft.com/fr/vs/older-d
 ## Ouverture d Unity
 * Ouvrir Unity Hub
 * Créer un nouveau projet
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/creation%20projet.png?raw=true)
+* Choisir l'option "projet 3d"
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/creation%20projet2.png)
+* Ouvrir ensuite le projet en choisissant la version 2017 d'Unity
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/ouverture%20projet.png)
 En ouvrant ce projet dans **Unity 2017**, vous vous retrouverez dans cette interface:
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/interface.png?token=AQXB25NYNZ5F5YBFS45BL5TBLVDXU)
 Il est possible que la caméra et la lumière par défaut ne soient pas visibles.
@@ -69,9 +74,12 @@ ___
 
 8. Cliquer sur Player Settings
 9. Dans Publishing Settings > activer la capacité Bluetooth et SpatialPerception
-10. Dans **Other settings** > configuration changer l'option "scripting backend": remplacer IL2CPP par **.NET**
+
 **image .NET**
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings.png?token=AQXB25LVRTM6LKSSKNDYCYLBLVGHM)
+10. Dans **Other settings** > configuration changer l'option "scripting backend": remplacer IL2CPP par **.NET**
+
+![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/.net.png?raw=true)
 
 11. Dans XR Settings > activer Virtual Reality Supported
 
@@ -85,11 +93,11 @@ ___
 5. Allumer l'hololens et le brancher au PC grâce au câble se trouvant dans la boîte
 6. Dans le dossier qui a été ouvert après le build, ouvrir le fichier **.sln** avec **Visual Studio 2017**.
 7. Un message apparaîtra: cliquer sur "installer"
-image visual studio 2017
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/visual%20studio%202017.png)
 8. Sur la fenêtre suivante, sélectionner "installer"
-image visual studio20172
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/visual%20studio20172.png)
 9. Attendre la fin de l'installation
-image vs sdk
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/visual%20studio%20sdk%20installer.png)
 ___
 10. Une fois dans Visual Studio, sélectionner Release / x86 / Device
 11. Clic droit dans la fenêtre du fichier > Déployer
