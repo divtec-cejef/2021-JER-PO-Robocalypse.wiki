@@ -107,6 +107,7 @@ ___
 
 ## Trouver le code pin de l Hololens
 * Vérifier si l'HoloLens est connecté au Wifi, sinon se connecter au réseau **DIVTEC-EXT**
+  * Si vous n'y arrivez pas, connectez-vous à DIVTEC-HOTSPOT
 * Pour trouver le code pin dans l'Hololens, se rendre dans **Settings/Update&Security/For developers.** et cliquer sur **pair**
 ![](https://us.v-cdn.net/6026774/uploads/editor/1b/7hjxeuc4iwff.png)
 ## Conclusion
