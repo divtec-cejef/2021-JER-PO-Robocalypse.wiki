@@ -104,7 +104,7 @@ ___
 11. Clic droit dans la fenêtre du fichier > Déployer
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
 12. Un code pin vous sera demandé: il faudra le trouver sur l'Hololens.
-13. 
+
 ## Trouver le code pin de l Hololens
 * Vérifier si l'HoloLens est connecté au Wifi, sinon se connecter au réseau **DIVTEC-EXT**
 * Pour trouver le code pin dans l'Hololens, se rendre dans **Settings/Update&Security/For developers.** et cliquer sur **pair**
