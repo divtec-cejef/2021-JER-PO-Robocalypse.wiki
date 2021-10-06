@@ -10,7 +10,7 @@
   * [Création d'un objet 3D](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Création-d-un-objet-3D)
   * [Modification des player settings](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Player-settings)
   * [Lancement du projet dans le casque](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Lancement-du-projet-dans-le-casque-Hololens-à-l-aide-de-Visual-Studio)
-  * [Partie Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Partie-hololens)
+  * [Partie Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Trouver-le-code-pin-dans-l-hololens)
 * [Conclusion](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Conclusion)
 
 
@@ -104,7 +104,7 @@ ___
 11. Clic droit dans la fenêtre du fichier > Déployer
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
 12. Un code pin vous sera demandé: il faudra le trouver sur l'Hololens.
-## Trouver le code pin de l'Hololens
+## Trouver le code pin de l Hololens
 * Vérifier si l'HoloLens est connecté au Wifi, sinon se connecter au réseau **DIVTEC-EXT**
 * Pour trouver le code pin dans l'Hololens, se rendre dans **Settings/Update&Security/For developers.**
 
