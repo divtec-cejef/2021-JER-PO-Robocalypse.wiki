@@ -78,7 +78,7 @@ ___
 
 
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings.png?token=AQXB25LVRTM6LKSSKNDYCYLBLVGHM)
-10. Dans **Other settings** > configuration changer l'option "scripting backend": remplacer IL2CPP par **.NET**
+10. Toujours dans Player Settings, dans l'option **Other settings** > configuration changer l'option "scripting backend": remplacer IL2CPP par **.NET**
 
 ![](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/blob/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/v2/.net.png?raw=true)
 
@@ -103,7 +103,7 @@ ___
 10. Une fois dans Visual Studio, sélectionner Release / x86 / Device
 11. Clic droit dans la fenêtre du fichier > Déployer
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
-12. Un code pin vous sera demandé.
+12. Un code pin vous sera demandé: il faudra le trouver sur l'Hololens.
 ## Partie Hololens
 En cours de réalisation
 ## Conclusion
