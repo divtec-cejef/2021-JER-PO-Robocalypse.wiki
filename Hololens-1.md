@@ -105,7 +105,7 @@ ___
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
 12. Un code pin vous sera demandé.
 ## Partie Hololens
-
+En cours de réalisation
 ## Conclusion
 Un cube est alors visible à travers l'Hololens: il est possible de se déplacer autour de celui-ci.
 
