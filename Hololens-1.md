@@ -25,7 +25,8 @@ Ce wiki permettra de visualiser un cube dans l'Hololens et de se déplacer autou
 * Unity Hub [https://unity3d.com/fr/get-unity/download](https://unity3d.com/fr/get-unity/download)
 * * Version 2017.4.40: https://unity3d.com/fr/get-unity/download/archive
 * Visual Studio
-* * Télécharger la version 2017: [https://visualstudio.microsoft.com/fr/vs/older-downloads/](https://visualstudio.microsoft.com/fr/vs/older-downloads//)
+* * La version 2017 de Visual Studio s'installera auomatiquement.
+Télécharger la version 2017: [https://visualstudio.microsoft.com/fr/vs/older-downloads/](https://visualstudio.microsoft.com/fr/vs/older-downloads//)
 
 
 ## Ouverture d Unity
@@ -53,22 +54,42 @@ Votre cube a été créé.
 
 ## Player settings
 1. Dans file > Build Settings
-2. Cliquer sur Player Settings
-3. Dans Publishing Settings > activer la capacité Bluetooth et SpatialPerception
-4. Dans **Other settings** > configuration changer l'option "scripting backend": remplacer IL2CPP par **.NET**
+2. Dans la liste des plateformes disponibles, sélectionner "Universal Studio Platform"
+3. CLiquer sur "Open download page"
+image build settings
+4. Ce lien vous mènera sur cette page:
+image universal 
+5 Fermer ensuite Unity.
+6. Une fois le téléchargement terminé, cliquer sur celui-ci pour lancer l'installation
+7. Une fois l'installation terminée, ouvrir le projet Unity à nouveau  
+
+8. Cliquer sur Player Settings
+9. Dans Publishing Settings > activer la capacité Bluetooth et SpatialPerception
+10. Dans **Other settings** > configuration changer l'option "scripting backend": remplacer IL2CPP par **.NET**
+**image .NET**
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings.png?token=AQXB25LVRTM6LKSSKNDYCYLBLVGHM)
 
-4. Dans XR Settings > activer Virtual Reality Supported
+11. Dans XR Settings > activer Virtual Reality Supported
 
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings_2.png?token=AQXB25IY333Y56VJGXDQUC3BLVGJW)
 
 ## Lancement du projet dans le casque Hololens à l aide de Visual Studio
 1. Depuis Unity, ouvrir à nouveau l'onglet file > Build Settings
 2. Sélectionner le SDK et la version de Visual Studio installée (ici 2017)
-3. Cliquer sur **Build**. Après un temps de chargement, le dossier dans lequel le build s'est effectué va s'ouvrir.
-4. Brancher l'Hololens au PC
-5. Dans le dossier qui a été ouvert après le build, ouvrir le fichier **.sln**. Une fois dans Visual Studio, sélectionner Release / x86 / Device
-6. Clic droit dans la fenêtre du fichier > Déployer
+3. Cliquer sur **Build**.
+4. Sélectionner un nouveau dossier pour le build. Après un temps de chargement, ce dossier va s'ouvrir et contiendra le build effectué.
+5. Allumer l'hololens et le brancher au PC grâce au câble se trouvant dans la boîte
+6. Dans le dossier qui a été ouvert après le build, ouvrir le fichier **.sln** avec **Visual Studio 2017**.
+7. Un message apparaîtra: cliquer sur "installer"
+image visual studio 2017
+8. Sur la fenêtre suivante, sélectionner "installer"
+image visual studio20172
+9. Attendre la fin de l'installation
+image vs sdk
+___
+10. Une fois dans Visual Studio, sélectionner Release / x86 / Device
+11. Clic droit dans la fenêtre du fichier > Déployer
+12. Un code pin vous sera demandé.
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
 
 ## Conclusion
