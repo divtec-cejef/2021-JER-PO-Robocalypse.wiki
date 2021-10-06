@@ -30,7 +30,9 @@ Télécharger la version 2017: [https://visualstudio.microsoft.com/fr/vs/older-d
 
 
 ## Ouverture d Unity
-En ouvrant Unity 2017, vous vous retrouverez dans cette interface:
+* Ouvrir Unity Hub
+* Créer un nouveau projet
+En ouvrant ce projet dans **Unity 2017**, vous vous retrouverez dans cette interface:
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/interface.png?token=AQXB25NYNZ5F5YBFS45BL5TBLVDXU)
 Il est possible que la caméra et la lumière par défaut ne soient pas visibles.
 
@@ -86,7 +88,7 @@ image visual studio 2017
 image visual studio20172
 9. Attendre la fin de l'installation
 image vs sdk
-
+___
 10. Une fois dans Visual Studio, sélectionner Release / x86 / Device
 11. Clic droit dans la fenêtre du fichier > Déployer
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
