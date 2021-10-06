@@ -10,7 +10,7 @@
   * [Création d'un objet 3D](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Création-d-un-objet-3D)
   * [Modification des player settings](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Player-settings)
   * [Lancement du projet dans le casque](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Lancement-du-projet-dans-le-casque-Hololens-à-l-aide-de-Visual-Studio)
-  * [Partie Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Trouver-le-code-pin-dans-l-hololens)
+  * [Partie Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Trouver-le-code-pin-de-l-hololens)
 * [Conclusion](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Conclusion)
 
 
