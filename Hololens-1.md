@@ -10,6 +10,7 @@
   * [Création d'un objet 3D](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Création-d-un-objet-3D)
   * [Modification des player settings](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Player-settings)
   * [Lancement du projet dans le casque](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Lancement-du-projet-dans-le-casque-Hololens-à-l-aide-de-Visual-Studio)
+  * [Partie Hololens](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Partie-hololens)
 * [Conclusion](https://github.com/divtec-cejef/2021-JER-PO-Robocalypse/wiki/Hololens-1/Hololens-1#Conclusion)
 
 
@@ -46,8 +47,8 @@ Il est possible que la caméra et la lumière par défaut ne soient pas visibles
 ## Création d un objet 3D
 * Rendez-vous sur la partie gauche de l'interface, faites un clic droit puis sélectionnez "3d object > Cube".
 * Si la caméra et la lumière ne sont pas présents, ajoutez les:
-* * Faites un clic droit sur la partie gauche de l'interface, puis "camera"
-* * Faites un nouveau clic droit sur la partie gauche de l'interface, puis sélectionnez "Light > Directional light"
+  * Faites un clic droit sur la partie gauche de l'interface, puis "camera"
+  * Faites un nouveau clic droit sur la partie gauche de l'interface, puis sélectionnez "Light > Directional light"
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/creer%20cube.png?token=AQXB25NEVJNNDSZS3ZGZ6W3BLVEEE)
 
 Votre cube a été créé.
@@ -75,7 +76,7 @@ ___
 8. Cliquer sur Player Settings
 9. Dans Publishing Settings > activer la capacité Bluetooth et SpatialPerception
 
-**image .NET**
+
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JER-PO-Robocalypse/main/2021-JER-PO-Robocalypse/Documentation/Image%20Wiki%20Github/Hololens/player_settings.png?token=AQXB25LVRTM6LKSSKNDYCYLBLVGHM)
 10. Dans **Other settings** > configuration changer l'option "scripting backend": remplacer IL2CPP par **.NET**
 
@@ -103,6 +104,8 @@ ___
 11. Clic droit dans la fenêtre du fichier > Déployer
 ![](https://raw.githubusercontent.com/divtec-cejef/2020-PO-HoloLens/main/img/d%C3%A9ployement_solution.png)
 12. Un code pin vous sera demandé.
+## Partie Hololens
+
 ## Conclusion
 Un cube est alors visible à travers l'Hololens: il est possible de se déplacer autour de celui-ci.
 
